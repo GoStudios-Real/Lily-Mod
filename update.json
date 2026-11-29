@@ -1,0 +1,25 @@
+{
+  "homepage": "https://gostudios-real.github.io/Lily-Mod/",
+  "changelog": "https://gostudios-real.github.io/Lily-Mod/changelog.html",
+  "1.1.0": {
+    "name": "Lily Mod 1.1.0",
+    "description": "AI world context, glowing LED eyes, BOX particles, HUD recording indicator, voice interrupt, server controls and more.",
+    "changelog": [
+      "Added Minecraft-aware AI answers (biome, time, nearby threats, health, inventory)",
+      "Added glowing cyan LED eyes and green chest core render layer",
+      "Added BOX opening particle burst and sound",
+      "Added on-screen 'Lily is listening' HUD indicator",
+      "Added voice interrupt (press V while Lily speaks)",
+      "Added clearer microphone error messages",
+      "Added server admin controls: allowAI, allowVoice, rateLimitSeconds",
+      "Version bump to 1.1.0 with update JSON"
+    ],
+    "gameVersion": "1.20.1",
+    "dependencies": []
+  },
+  "1.0.0": {
+    "name": "Lily Mod 1.0.0",
+    "description": "Initial release.",
+    "gameVersion": "1.20.1"
+  }
+}
